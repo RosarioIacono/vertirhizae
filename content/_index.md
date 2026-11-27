@@ -53,8 +53,8 @@ We combine:
 - **Chemical profiling** of root exudates to study how plants interact with microbes  
 - A **prototype vertical farming system** designed specifically for ecological research
 
-🧪 [Learn more about our experimental setup →](./prototype.md)  
-📑 [Explore project objectives and timeline →](./project-details.md)
+🧪 [Learn more about our experimental setup →](/prototype/)  
+📑 [Explore project objectives and timeline →](/project-details/)
 
 ---
 
